@@ -19,7 +19,7 @@
   "author": "DIVZ (https://divz.com.br)",
   "keywords": ["mcp", "modelcontextprotocol", "mcp-server", "divz", "postgres", "postgresql", "serverless", "database", "dbaas", "claude", "cursor", "codex", "brasil", "lgpd"],
   "engines": { "node": ">=20" },
-  "publishConfig": { "access": "public", "provenance": true },
+  "publishConfig": { "access": "public" },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
