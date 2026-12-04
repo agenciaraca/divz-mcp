@@ -1,0 +1,34 @@
+{
+  "name": "@divz/mcp",
+  "version": "2.0.0",
+  "description": "MCP server for DIVZ, the managed serverless PostgreSQL from Brazil: create databases, run SQL, branch, inspect schema, advisors and TypeScript types from Claude, Cursor, Codex, VS Code and any MCP client.",
+  "mcpName": "br.com.divz/mcp",
+  "type": "module",
+  "bin": { "divz-mcp": "dist/index.js" },
+  "main": "dist/lib.js",
+  "types": "dist/lib.d.ts",
+  "exports": {
+    ".": { "types": "./dist/lib.d.ts", "default": "./dist/lib.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "homepage": "https://divz.com.br/docs/mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/agenciaraca/divz-mcp.git" },
+  "bugs": { "url": "https://github.com/agenciaraca/divz-mcp/issues" },
+  "license": "MIT",
+  "author": "DIVZ (https://divz.com.br)",
+  "keywords": ["mcp", "modelcontextprotocol", "mcp-server", "divz", "postgres", "postgresql", "serverless", "database", "dbaas", "claude", "cursor", "codex", "brasil", "lgpd"],
+  "engines": { "node": ">=20" },
+  "publishConfig": { "access": "public", "provenance": true },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "tsc"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": { "typescript": "^5.6.3", "@types/node": "^20.14.0" }
+}

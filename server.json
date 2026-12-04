@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "br.com.divz/mcp",
+  "title": "DIVZ PostgreSQL",
+  "description": "Managed serverless PostgreSQL from Brazil: create databases, run SQL, branch, schema, advisors, TS types.",
+  "websiteUrl": "https://divz.com.br/docs/mcp",
+  "repository": { "url": "https://github.com/agenciaraca/divz-mcp", "source": "github" },
+  "version": "2.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@divz/mcp",
+      "version": "2.0.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "DIVZ_API_KEY", "description": "API key from console.divz.com.br → Settings → API keys", "isRequired": true, "isSecret": true },
+        { "name": "DIVZ_READ_ONLY", "description": "Set to 1 to hide tools that write", "isRequired": false },
+        { "name": "DIVZ_PROJECT", "description": "Lock the server to one project (slug)", "isRequired": false }
+      ]
+    }
+  ]
+}
