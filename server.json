@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "name": "br.com.divz/mcp",
   "title": "DIVZ PostgreSQL",
-  "description": "Managed serverless PostgreSQL from Brazil: create databases, run SQL, branch, schema, advisors, TS types.",
+  "description": "Managed PostgreSQL from Brazil: create databases, run SQL and migrations, branches, advisors.",
   "websiteUrl": "https://divz.com.br/docs/mcp",
   "repository": { "url": "https://github.com/agenciaraca/divz-mcp", "source": "github" },
   "version": "2.0.0",
