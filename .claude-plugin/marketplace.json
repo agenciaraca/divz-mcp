@@ -1,0 +1,14 @@
+{
+  "name": "divz",
+  "owner": { "name": "DIVZ", "url": "https://divz.com.br" },
+  "metadata": { "description": "DIVZ — managed serverless PostgreSQL from Brazil" },
+  "plugins": [
+    {
+      "name": "divz",
+      "source": "./plugin",
+      "description": "PostgreSQL for your agent: create databases, schema, SQL, migrations on branches, advisors and TypeScript types on DIVZ.",
+      "category": "database",
+      "homepage": "https://divz.com.br/docs/mcp"
+    }
+  ]
+}

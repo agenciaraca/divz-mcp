@@ -12,7 +12,14 @@ This [Model Context Protocol](https://modelcontextprotocol.io) server lets Claud
    A **READ** key makes everything read-only on the DIVZ side.
 2. Add the server to your client:
 
-**Claude Code**
+**Claude Code plugin** (MCP + a skill that teaches safe migrations on branches)
+```bash
+/plugin marketplace add agenciaraca/divz-mcp
+/plugin install divz@divz
+```
+Set `DIVZ_API_KEY` in your shell before starting Claude Code.
+
+**Claude Code** (MCP only)
 ```bash
 claude mcp add divz -e DIVZ_API_KEY=divz_your_key -- npx -y @divz/mcp
 ```
@@ -39,6 +46,8 @@ env = { DIVZ_API_KEY = "divz_your_key" }
 ```
 
 Then ask: *"Create a Postgres database for my todo app, add the tables and give me the DATABASE_URL."*
+
+Using Codex or Cursor? See [AGENTS.md](AGENTS.md) for a snippet that tells the agent how to use DIVZ.
 
 ## Options
 

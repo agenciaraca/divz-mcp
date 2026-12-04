@@ -1,0 +1,10 @@
+{
+  "name": "divz",
+  "version": "2.0.0",
+  "description": "DIVZ managed PostgreSQL: MCP server + skill to create databases, migrate safely on branches and wire DATABASE_URL.",
+  "author": { "name": "DIVZ", "url": "https://divz.com.br" },
+  "homepage": "https://divz.com.br/docs/mcp",
+  "repository": "https://github.com/agenciaraca/divz-mcp",
+  "license": "MIT",
+  "keywords": ["postgres", "postgresql", "database", "mcp", "divz"]
+}

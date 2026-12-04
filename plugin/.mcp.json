@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "divz": {
+      "command": "npx",
+      "args": ["-y", "@divz/mcp@2"],
+      "env": { "DIVZ_API_KEY": "${DIVZ_API_KEY}" }
+    }
+  }
+}
