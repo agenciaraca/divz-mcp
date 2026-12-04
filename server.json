@@ -4,18 +4,50 @@
   "title": "DIVZ PostgreSQL",
   "description": "Managed PostgreSQL from Brazil: create databases, run SQL and migrations, branches, advisors.",
   "websiteUrl": "https://divz.com.br/docs/mcp",
-  "repository": { "url": "https://github.com/agenciaraca/divz-mcp", "source": "github" },
-  "version": "2.0.0",
+  "repository": {
+    "url": "https://github.com/agenciaraca/divz-mcp",
+    "source": "github"
+  },
+  "version": "2.0.1",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@divz/mcp",
       "version": "2.0.0",
-      "transport": { "type": "stdio" },
+      "transport": {
+        "type": "stdio"
+      },
       "environmentVariables": [
-        { "name": "DIVZ_API_KEY", "description": "API key from console.divz.com.br → Settings → API keys", "isRequired": true, "isSecret": true },
-        { "name": "DIVZ_READ_ONLY", "description": "Set to 1 to hide tools that write", "isRequired": false },
-        { "name": "DIVZ_PROJECT", "description": "Lock the server to one project (slug)", "isRequired": false }
+        {
+          "name": "DIVZ_API_KEY",
+          "description": "API key from console.divz.com.br → Settings → API keys",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "DIVZ_READ_ONLY",
+          "description": "Set to 1 to hide tools that write",
+          "isRequired": false
+        },
+        {
+          "name": "DIVZ_PROJECT",
+          "description": "Lock the server to one project (slug)",
+          "isRequired": false
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.divz.com.br/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer divz_... (API key from console.divz.com.br → Settings → API keys)",
+          "isRequired": true,
+          "isSecret": true
+        }
       ]
     }
   ]
